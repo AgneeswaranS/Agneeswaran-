@@ -1,3 +1,1 @@
-<p align="center">
-  <img src="https://github.com/AgneeswaranS/Agneeswaran-/raw/main/banner.png" width="100%" alt="Agneeswaran Developer Banner">
-</p>
+[Agneeswaran Developer Banner](https://github.com/AgneeswaranS/Agneeswaran-/blob/main/banner.png) ([image](https://github.com/AgneeswaranS/Agneeswaran-/raw/main/banner.png))
